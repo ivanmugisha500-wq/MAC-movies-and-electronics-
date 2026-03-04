@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAC Electronics & Movies</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fafafa;
+        }
+        header {
+            background: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.4em;
+        }
+        header p {
+            margin: 5px 0 15px;
+            font-size: 1.1em;
+        }
+        .gallery {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 15px;
+        }
+        .gallery img {
+            width: 200px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #0d47a1;
+            text-align: center;
+        }
+        .contact, .location {
+            background: #ffffff;
+            margin: 10px 0;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .contact a {
+            color: #0d47a1;
+            font-weight: bold;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #0d47a1;
+            color: white;
+            margin-top: 20px;
+        }
+        @media (max-width: 600px) {
+            .gallery img {
+                width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MAC Electronics & Movies</h1>
+    <p>Your one-stop shop for electronics accessories and translated movies</p>
+</header>
+
+<section class="products">
+    <h2>Phone Accessories Gallery</h2>
+    <div class="gallery">
+        <!-- Sample images — replace these with yours -->
+        <img src="https://via.placeholder.com/300x200?text=Phone+Case" alt="Phone Case">
+        <img src="https://via.placeholder.com/300x200?text=Headphones" alt="Headphones">
+        <img src="https://via.placeholder.com/300x200?text=Chargers" alt="Chargers">
+        <img src="https://via.placeholder.com/300x200?text=Screen+Protector" alt="Screen Protector">
+    </div>
+</section>
+
+<section class="movies">
+    <h2>Popular Movie Posters</h2>
+    <div class="gallery">
+        <!-- Sample posters — replace with real movie poster images -->
+        <img src="https://via.placeholder.com/300x200?text=Movie+1" alt="Movie 1">
+        <img src="https://via.placeholder.com/300x200?text=Movie+2" alt="Movie 2">
+        <img src="https://via.placeholder.com/300x200?text=Movie+3" alt="Movie 3">
+        <img src="https://via.placeholder.com/300x200?text=Movie+4" alt="Movie 4">
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>WhatsApp: <a href="https://wa.me/256785489952" target="_blank">0785489952</a></p>
+</section>
+
+<section class="location">
+    <h2>Our Location</h2>
+    <iframe 
+        src="https://www.google.com/maps?q=Akright,+Namulanda+Parish,+Kajjansi+Town+Council,+Wakiso+District,+Uganda&output=embed">
+    </iframe>
+</section>
+
+<footer>
+    © 2026 MAC Electronics & Movies — All Rights Reserved
+</footer>
+
+</body>
+</html>
